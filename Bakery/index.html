@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тёплая Корка — Пекарня и кондитерская</title>
+  <meta name="description" content="Пекарня «Тёплая Корка»: хлеб на 36-часовой закваске, утренние круассаны на масле 82,5% и домашние торты без мастики с доставкой и самовывозом.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Тёплая Корка — на главную">
+        <span class="brand-name">Тёплая Корка</span>
+        <span class="brand-sub">ул. Хлебная, 14 · 07:00–21:00</span>
+      </a>
+
+      <nav aria-label="Основное меню">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="cakes.html">Торты на заказ</a></li>
+          <li><a href="about.html">О пекарне</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#oven-schedule" class="oven-live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-oven-pill>08:30 · Тартин и круассаны</span>
+        </a>
+        <button type="button" class="cart-pill-btn" data-open-cart aria-label="Открыть корзину">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Корзина · <span class="cart-count-dot" data-cart-count>0</span></span>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="Открыть навигацию">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-stage" aria-labelledby="hero-title">
+      <div class="hero-oven-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">Открыли печь —<br><span class="hero-title-accent">забирайте горячим</span></h1>
+          <p class="hero-lead">
+            Печём пять раз в день без улучшителей и мастики. Загляните по дороге на Хлебную, 14 или соберите заказ за минуту.
+          </p>
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-primary">
+              Собрать заказ
+              <svg class="arrow-shift" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#oven-schedule" class="btn btn-outline">Когда следующая партия</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bread-stage">
+        <div class="hero-bread-arm">
+          <div class="hero-bread-hold">
+            <div class="hero-steam-reveal" aria-hidden="true">
+              <span class="hero-steam-wisp hero-steam-wisp--primary"></span>
+              <span class="hero-steam-wisp hero-steam-wisp--secondary"></span>
+            </div>
+            <img
+              class="hero-bread-peel"
+              src="images/hero-bread-peel.png"
+              alt="Горячий ремесленный хлеб на деревянной лопате в перчатке пекаря с поднимающимся паром"
+              width="836"
+              height="365"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hot-batch-wrap">
+      <div class="container">
+        <section class="hot-batch-shelf" aria-label="Горячая партия прямо сейчас">
+          <span class="hot-batch-pill" data-oven-batch-time>Горячая партия · 08:30</span>
+          <div class="hot-batch-grid">
+            <article class="hot-batch-item" data-open-product="tartine-sourdough" tabindex="0" role="button" aria-label="Открыть: Тартин 36 ч">
+              <div class="hot-batch-thumb">
+                <img src="images/tartine-fresh.jpg" alt="Тартин на 36-часовой закваске">
+              </div>
+              <div class="hot-batch-info">
+                <div class="hot-batch-title">Тартин 36 ч</div>
+                <div class="hot-batch-price">11,50 BYN</div>
+                <button type="button" class="hot-batch-add" data-quick-add="tartine-sourdough">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="hot-batch-item" data-open-product="croissant-classic" tabindex="0" role="button" aria-label="Открыть: Круассан 82,5%">
+              <div class="hot-batch-thumb">
+                <img src="images/pastries-croissants.jpg" alt="Сливочный круассан на масле 82,5%" style="object-position: 28% 36%;">
+              </div>
+              <div class="hot-batch-info">
+                <div class="hot-batch-title">Круассан 82,5%</div>
+                <div class="hot-batch-price">5,80 BYN</div>
+                <button type="button" class="hot-batch-add" data-quick-add="croissant-classic">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="hot-batch-item" data-open-product="medovik-cake" tabindex="0" role="button" aria-label="Открыть: Медовик на мёде">
+              <div class="hot-batch-thumb">
+                <img src="images/cake-signature.jpg" alt="Медовик на гречишном мёде" style="object-position: 28% 58%;">
+              </div>
+              <div class="hot-batch-info">
+                <div class="hot-batch-title">Медовик на мёде</div>
+                <div class="hot-batch-price">64 BYN</div>
+                <button type="button" class="hot-batch-add" data-quick-add="medovik-cake">+ В корзину</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="section section-tight-top">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 class="section-title">Свежее в пекарне сегодня</h2>
+            <p class="section-lead">Нажмите на любую позицию — покажем корочку поближе, честный состав и время выхода из печи.</p>
+          </div>
+          <a href="menu.html" class="btn btn-outline btn-sm">
+            Всё меню (12)
+            <svg class="arrow-shift" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="fresh-grid">
+          <article class="fresh-card" data-open-product="cardamom-bun" tabindex="0" role="button" aria-label="Открыть: Улитка с корицей">
+            <div class="fresh-card-top">
+              <div class="fresh-card-thumb">
+                <img src="images/pastries-croissants.jpg" alt="Улитка с корицей и кардамоном" style="object-position: 46% 62%;" loading="lazy">
+              </div>
+              <div>
+                <h3 class="fresh-card-name">Улитка с корицей</h3>
+                <div class="fresh-card-weight">120 г · с 07:00</div>
+              </div>
+            </div>
+            <div class="fresh-card-foot">
+              <span class="fresh-card-price">6,40 BYN</span>
+              <button type="button" class="btn-quick-add" data-quick-add="cardamom-bun">+ В корзину</button>
+            </div>
+          </article>
+
+          <article class="fresh-card" data-open-product="rye-malt-caraway" tabindex="0" role="button" aria-label="Открыть: Бородинский">
+            <div class="fresh-card-top">
+              <div class="fresh-card-thumb">
+                <img src="images/card-rye-dark.jpg" alt="Бородинский на заварном солоде" loading="lazy">
+              </div>
+              <div>
+                <h3 class="fresh-card-name">Бородинский</h3>
+                <div class="fresh-card-weight">650 г · с 11:00</div>
+              </div>
+            </div>
+            <div class="fresh-card-foot">
+              <span class="fresh-card-price">9,80 BYN</span>
+              <button type="button" class="btn-quick-add" data-quick-add="rye-malt-caraway">+ В корзину</button>
+            </div>
+          </article>
+
+          <article class="fresh-card" data-open-product="baguette-tradition" tabindex="0" role="button" aria-label="Открыть: Багет французский">
+            <div class="fresh-card-top">
+              <div class="fresh-card-thumb">
+                <img src="images/bread-sourdough.jpg" alt="Багет французский Традиция" style="object-position: 78% 36%;" loading="lazy">
+              </div>
+              <div>
+                <h3 class="fresh-card-name">Багет французский</h3>
+                <div class="fresh-card-weight">320 г · 08:30 и 14:00</div>
+              </div>
+            </div>
+            <div class="fresh-card-foot">
+              <span class="fresh-card-price">5,90 BYN</span>
+              <button type="button" class="btn-quick-add" data-quick-add="baguette-tradition">+ В корзину</button>
+            </div>
+          </article>
+
+          <article class="fresh-card" data-open-product="pistachio-berry-cake" tabindex="0" role="button" aria-label="Открыть: Тарт с ягодами">
+            <div class="fresh-card-top">
+              <div class="fresh-card-thumb">
+                <img src="images/cake-signature.jpg" alt="Тарт и торт Фисташка и малина со свежими ягодами" style="object-position: 80% 42%;" loading="lazy">
+              </div>
+              <div>
+                <h3 class="fresh-card-name">Тарт с ягодами</h3>
+                <div class="fresh-card-weight">1,6 кг · на заказ</div>
+              </div>
+            </div>
+            <div class="fresh-card-foot">
+              <span class="fresh-card-price">78 BYN</span>
+              <button type="button" class="btn-quick-add" data-quick-add="pistachio-berry-cake">+ В корзину</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pistachio">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 class="section-title">Домашние торты без мастики</h2>
+            <p class="section-lead">Готовим на деревенской сметане, сливках 33%, гречишном мёде и бельгийском шоколаде. Украшаем свежими ягодами и ромашками.</p>
+          </div>
+          <a href="cakes.html#cake-builder" class="btn btn-dark">Собрать свой торт</a>
+        </div>
+
+        <div class="editorial-spread">
+          <article class="spread-card" data-open-product="medovik-cake" tabindex="0" role="button" aria-label="Открыть карточку: Медовик на гречишном мёде">
+            <div class="spread-photo">
+              <img src="images/cake-signature.jpg" alt="Медовик на гречишном мёде" style="object-position: 28% 58%;" loading="lazy">
+            </div>
+            <div class="spread-body">
+              <div>
+                <div class="spread-meta">1,5 кг · 8 порций</div>
+                <h3 class="spread-title">Медовик на гречишном мёде</h3>
+                <p class="spread-text">Десять тонких янтарных коржей, сметанно-сливочный крем без лишней сладости и ночь пропитки перед выдачей.</p>
+              </div>
+              <div class="spread-foot">
+                <span class="spread-price">64 BYN</span>
+                <button type="button" class="btn btn-primary btn-sm" data-quick-add="medovik-cake">+ В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spread-card" data-open-product="chocolate-caramel-cake" tabindex="0" role="button" aria-label="Открыть карточку: Тёмный шоколад и солёная карамель">
+            <div class="spread-photo">
+              <img src="images/cake-chocolate.jpg" alt="Торт Тёмный шоколад и солёная карамель с жареным фундуком" loading="lazy">
+            </div>
+            <div class="spread-body">
+              <div>
+                <div class="spread-meta">1,7 кг · 10 порций</div>
+                <h3 class="spread-title">Шоколад и солёная карамель</h3>
+                <p class="spread-text">Влажные коржи на Callebaut 70%, тягучая домашняя карамель со щепоткой морской соли и обжаренный фундук.</p>
+              </div>
+              <div class="spread-foot">
+                <span class="spread-price">82 BYN</span>
+                <button type="button" class="btn btn-primary btn-sm" data-quick-add="chocolate-caramel-cake">+ В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pine" id="oven-schedule">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 class="section-title">Когда достаём из печи</h2>
+            <p class="section-lead">Не печём впрок с ночи на весь день — делаем пять свежих закладок, чтобы хлеб попадал к вам ещё тёплым.</p>
+          </div>
+          <a href="menu.html" class="btn btn-outline-light">Перейти в каталог</a>
+        </div>
+
+        <div id="oven-schedule-grid" class="oven-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-craft">
+          <figure class="craft-figure">
+            <img src="images/baker-craft.jpg" alt="Пекарь делает надрез на тесте перед посадкой в каменную печь" loading="lazy">
+            <figcaption class="craft-caption">
+              <span>04:30 утра · Цех на Хлебной, 14</span>
+              <span>Каменный под 250 °C</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <h2 class="section-title">Почему хлеб пахнет до самой улицы</h2>
+            <p class="section-lead">
+              Никаких секретных добавок — просто даём тесту спокойно подойти в холоде, берём честное сливочное масло 82,5% и печём прямо на раскалённом камне.
+            </p>
+
+            <div class="craft-list">
+              <div class="craft-item">
+                <h3>Пятилетняя живая закваска</h3>
+                <p>Кормим её дважды в день — хлеб получается с мягким влажным мякишем и не черствеет к вечеру.</p>
+              </div>
+              <div class="craft-item">
+                <h3>Фермерское масло 82,5% и мёд с пасеки</h3>
+                <p>Никакого маргарина и растительных сливок. Всё, что лежит на столе в цеху, можно спокойно дать детям.</p>
+              </div>
+              <div class="craft-item">
+                <h3>Прямой жар каменной печи</h3>
+                <p>Камень сразу схватывает корочку до звонкого хруста и держит аромат внутри каравая.</p>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="about.html" class="btn btn-dark">Как устроен наш цех</a>
+              <a href="cakes.html#cake-builder" class="btn btn-outline">Собрать торт</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pistachio">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Что говорят соседи</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <blockquote class="quote-card">
+            <p class="quote-text">«Захожу утром за одним багетом, а выхожу с тёплым тартином и двумя улитками с кардамоном — пройти мимо запаха просто нереально».</p>
+            <footer class="quote-author">
+              <strong>Анна Соколова</strong>
+              <span>Заходит по утрам перед работой</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p class="quote-text">«Брали Медовик на 3 кг к юбилею мамы. Не приторный, коржи тают, пахнет настоящим гречишным мёдом. Съели за один вечер до крошки».</p>
+            <footer class="quote-author">
+              <strong>Дмитрий Волков</strong>
+              <span>Заказывал семейный торт</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p class="quote-text">«Круассаны хрустят по-настоящему, без привкуса маргарина. А фисташково-малиновый торт берём уже на третий день рождения подряд».</p>
+            <footer class="quote-author">
+              <strong>Мария Лебедева</strong>
+              <span>Постоянная гостья с 2022 года</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-name">Тёплая Корка</span>
+            <span class="brand-sub">Пекарня и кондитерская · с 2021</span>
+          </a>
+          <p>Хлеб на живой закваске, утренние круассаны на масле 82,5% и домашние торты без мастики каждый день с 7 утра.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="menu.html">Меню и цены</a></li>
+            <li><a href="cakes.html">Торты на заказ</a></li>
+            <li><a href="about.html">О пекарне и контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>На витрине</h4>
+          <ul>
+            <li><a href="menu.html?category=bread">Хлеб на закваске</a></li>
+            <li><a href="menu.html?category=pastry">Сдоба и круассаны</a></li>
+            <li><a href="menu.html?category=cakes">Авторские торты</a></li>
+            <li><a href="cakes.html#cake-builder">Конструктор торта</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Заходите в гости</h4>
+          <ul>
+            <li>ул. Хлебная, 14, вход со двора</li>
+            <li>Ежедневно: 07:00 – 21:00</li>
+            <li><a href="tel:+375291234567">+375 (29) 123-45-67</a></li>
+            <li><a href="mailto:hello@teplayakorka.by">hello@teplayakorka.by</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Пекарня «Тёплая Корка»</span>
+        <span>Бесплатная доставка заказов от 65 BYN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

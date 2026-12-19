@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню и цены в BYN — Пекарня «Тёплая Корка»</title>
+  <meta name="description" content="Полное меню пекарни «Тёплая Корка» в белорусских рублях (BYN): хлеб на закваске, круассаны на масле 82,5% и авторские торты.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Тёплая Корка — на главную">
+        <span class="brand-name">Тёплая Корка</span>
+        <span class="brand-sub">ул. Хлебная, 14 · 07:00–21:00</span>
+      </a>
+
+      <nav aria-label="Основное меню">
+        <ul class="nav-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="menu.html" class="active">Меню</a></li>
+          <li><a href="cakes.html">Торты на заказ</a></li>
+          <li><a href="about.html">О пекарне</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#oven-schedule" class="oven-live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-oven-pill>08:30 · Тартин и круассаны</span>
+        </a>
+        <button type="button" class="cart-pill-btn" data-open-cart aria-label="Открыть корзину">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Корзина · <span class="cart-count-dot" data-cart-count>0</span></span>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="Открыть навигацию">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <h1>Что печём сегодня</h1>
+            <p class="page-hero-lead">
+              Нажмите на любую карточку, чтобы приблизить корочку, прочитать состав без мелкого шрифта и отложить выпечку в корзину.
+            </p>
+          </div>
+
+          <div class="colophon-card">
+            <div class="colophon-row">
+              <span>Утренняя сдоба</span>
+              <strong>с 07:00 ежедневно</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Хлеб на закваске</span>
+              <strong>08:30 · 11:00 · 17:00</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Торты на витрине</span>
+              <strong>с 14:00 кусочками и целиком</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Доставка</span>
+              <strong>бесплатно от 65 BYN</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Категории выпечки">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter-category="all">
+              <span>Вся витрина</span>
+              <span class="filter-count">12</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter-category="bread">
+              <span>Хлеб на закваске</span>
+              <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter-category="pastry">
+              <span>Сдоба и круассаны</span>
+              <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter-category="cakes">
+              <span>Авторские торты</span>
+              <span class="filter-count">5</span>
+            </button>
+          </div>
+
+          <div class="menu-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="search" id="menu-search-input" placeholder="Найти тартин, круассан, мёд..." aria-label="Поиск выпечки">
+          </div>
+        </div>
+
+        <div id="menu-product-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-pistachio">
+      <div class="container">
+        <div class="split-craft">
+          <div>
+            <h2 class="section-title">Нужен торт на день рождения или семейный ужин?</h2>
+            <p class="section-lead">
+              В конструкторе можно выбрать вес от 1,5 до 4 кг, любимый бисквит, ягодную или карамельную начинку и сразу увидеть итоговую цену в BYN.
+            </p>
+            <div class="hero-actions">
+              <a href="cakes.html#cake-builder" class="btn btn-primary">Собрать торт</a>
+              <a href="about.html#contacts" class="btn btn-outline">Позвонить кондитеру</a>
+            </div>
+          </div>
+
+          <figure class="craft-figure">
+            <img src="images/cake-signature.jpg" alt="Авторские торты с ромашками, малиной и инжиром" loading="lazy">
+            <figcaption class="craft-caption">
+              <span>Готовим за 24 часа</span>
+              <span>От 1,5 до 4 кг</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-name">Тёплая Корка</span>
+            <span class="brand-sub">Пекарня и кондитерская · с 2021</span>
+          </a>
+          <p>Хлеб на живой закваске, утренние круассаны на масле 82,5% и домашние торты без мастики каждый день с 7 утра.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="menu.html">Меню и цены</a></li>
+            <li><a href="cakes.html">Торты на заказ</a></li>
+            <li><a href="about.html">О пекарне и контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>На витрине</h4>
+          <ul>
+            <li><a href="menu.html?category=bread">Хлеб на закваске</a></li>
+            <li><a href="menu.html?category=pastry">Сдоба и круассаны</a></li>
+            <li><a href="menu.html?category=cakes">Авторские торты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Заходите в гости</h4>
+          <ul>
+            <li>ул. Хлебная, 14, вход со двора</li>
+            <li>Ежедневно: 07:00 – 21:00</li>
+            <li><a href="tel:+375291234567">+375 (29) 123-45-67</a></li>
+            <li><a href="mailto:hello@teplayakorka.by">hello@teplayakorka.by</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Пекарня «Тёплая Корка»</span>
+        <span>Бесплатная доставка заказов от 65 BYN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

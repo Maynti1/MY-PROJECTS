@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Торты на заказ в BYN — Пекарня «Тёплая Корка»</title>
+  <meta name="description" content="Домашние торты без мастики в «Тёплой Корке»: Медовик на гречишном мёде, Фисташка-малина, Шоколад-карамель или индивидуальная сборка в конструкторе.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Тёплая Корка — на главную">
+        <span class="brand-name">Тёплая Корка</span>
+        <span class="brand-sub">ул. Хлебная, 14 · 07:00–21:00</span>
+      </a>
+
+      <nav aria-label="Основное меню">
+        <ul class="nav-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="cakes.html" class="active">Торты на заказ</a></li>
+          <li><a href="about.html">О пекарне</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#oven-schedule" class="oven-live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-oven-pill>08:30 · Тартин и круассаны</span>
+        </a>
+        <button type="button" class="cart-pill-btn" data-open-cart aria-label="Открыть корзину">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Корзина · <span class="cart-count-dot" data-cart-count>0</span></span>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="Открыть навигацию">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <h1>Праздничные торты без тяжёлой мастики</h1>
+            <p class="page-hero-lead">
+              Украшаем живыми ягодами, инжиром, ромашками и тёплой карамелью. Выбирайте готовый вкус или соберите свой в конструкторе ниже.
+            </p>
+          </div>
+
+          <div class="colophon-card">
+            <div class="colophon-row">
+              <span>Срок готовности</span>
+              <strong>от 24 часов</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Крем и начинки</span>
+              <strong>маскарпоне, сливки 33%, ягоды</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Вес на заказ</span>
+              <strong>от 1,5 до 4 кг</strong>
+            </div>
+            <div class="colophon-row">
+              <span>Коробка с лентой</span>
+              <strong>включена в цену</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Готовые фирменные торты</h2>
+          <p class="section-lead">Нажмите на торт, чтобы посмотреть состав и разрез, или сразу положите его в корзину.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-open-product="medovik-cake" tabindex="0" role="button" aria-label="Открыть: Медовик на гречишном мёде">
+            <div class="product-card-media">
+              <img src="images/cake-signature.jpg" alt="Медовик на гречишном мёде" style="object-position: 28% 58%;" loading="lazy">
+              <span class="product-badge is-warm">Любимый у гостей</span>
+              <span class="product-zoom-chip" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-meta-top">
+                <span>Авторский торт</span>
+                <span>10 коржей · 12 ч пропитки</span>
+              </div>
+              <h3 class="product-card-title">Медовик на мёде</h3>
+              <p class="product-card-desc">Десять тонких медовых коржей со взбитым сметанно-сливочным кремом и нотой гречишного мёда.</p>
+              <div class="product-card-footer">
+                <div>
+                  <span class="product-price">64 BYN</span>
+                  <span class="product-weight">1,5 кг · 8 порций</span>
+                </div>
+                <button type="button" class="btn-quick-add" data-quick-add="medovik-cake">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  Заказать
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-open-product="pistachio-berry-cake" tabindex="0" role="button" aria-label="Открыть: Фисташка и малина">
+            <div class="product-card-media">
+              <img src="images/cake-signature.jpg" alt="Торт Фисташка и малина со свежим инжиром" style="object-position: 80% 42%;" loading="lazy">
+              <span class="product-badge">Свежие ягоды</span>
+              <span class="product-zoom-chip" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-meta-top">
+                <span>Авторский торт</span>
+                <span>Сборка за 24 часа</span>
+              </div>
+              <h3 class="product-card-title">Фисташка и малина</h3>
+              <p class="product-card-desc">Ореховый фисташковый бисквит, яркое малиновое конфи и воздушный крем на маскарпоне.</p>
+              <div class="product-card-footer">
+                <div>
+                  <span class="product-price">78 BYN</span>
+                  <span class="product-weight">1,6 кг · 8 порций</span>
+                </div>
+                <button type="button" class="btn-quick-add" data-quick-add="pistachio-berry-cake">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  Заказать
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-open-product="chocolate-caramel-cake" tabindex="0" role="button" aria-label="Открыть: Шоколад и солёная карамель">
+            <div class="product-card-media">
+              <img src="images/cake-chocolate.jpg" alt="Торт Тёмный шоколад и солёная карамель" loading="lazy">
+              <span class="product-badge is-warm">Callebaut 70%</span>
+              <span class="product-zoom-chip" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              </span>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-meta-top">
+                <span>Авторский торт</span>
+                <span>Тройной ганаш</span>
+              </div>
+              <h3 class="product-card-title">Шоколад и карамель</h3>
+              <p class="product-card-desc">Влажные шоколадные коржи, тягучая домашняя карамель со щепоткой морской соли и жареный фундук.</p>
+              <div class="product-card-footer">
+                <div>
+                  <span class="product-price">82 BYN</span>
+                  <span class="product-weight">1,7 кг · 10 порций</span>
+                </div>
+                <button type="button" class="btn-quick-add" data-quick-add="chocolate-caramel-cake">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  Заказать
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pistachio" id="cake-builder">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Соберите свой торт к празднику</h2>
+          <p class="section-lead">Выберите вес, бисквит, начинку и украшение — карточка справа сразу посчитает точную цену в BYN.</p>
+        </div>
+
+        <div class="builder-layout">
+          <div class="builder-sheet">
+            <div class="builder-step">
+              <div class="builder-step-head">
+                <span class="builder-step-num">1</span>
+                <h3 class="builder-step-title">Сколько гостей ждёте?</h3>
+              </div>
+              <div class="option-grid option-grid-4">
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="weight" data-value="1.5">
+                  <strong>1,5 кг</strong>
+                  <small>7–9 гостей</small>
+                </button>
+                <button type="button" class="option-card selected" aria-pressed="true" data-cake-group="weight" data-value="2">
+                  <strong>2 кг</strong>
+                  <small>10–12 гостей</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="weight" data-value="3">
+                  <strong>3 кг</strong>
+                  <small>15–18 гостей</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="weight" data-value="4">
+                  <strong>4 кг</strong>
+                  <small>20–24 гостя</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="builder-step-head">
+                <span class="builder-step-num">2</span>
+                <h3 class="builder-step-title">Основа и коржи</h3>
+              </div>
+              <div class="option-grid">
+                <button type="button" class="option-card selected" aria-pressed="true" data-cake-group="sponge" data-label="Медовые карамельные коржи" data-price="46" data-aroma="тёплого гречишного мёда">
+                  <strong>Медовые карамельные коржи</strong>
+                  <small>46 BYN/кг · Пасечный мёд</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="sponge" data-label="Фисташковый бисквит" data-price="52" data-aroma="жареной сицилийской фисташки">
+                  <strong>Фисташковый бисквит</strong>
+                  <small>52 BYN/кг · Ореховый вкус</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="sponge" data-label="Влажный тёмный шоколад" data-price="49" data-aroma="горького бельгийского какао">
+                  <strong>Влажный тёмный шоколад</strong>
+                  <small>49 BYN/кг · Callebaut 70%</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="sponge" data-label="Ванильный шифоновый бисквит" data-price="44" data-aroma="натуральной бурбонской ванили">
+                  <strong>Ванильный шифоновый</strong>
+                  <small>44 BYN/кг · Воздушный и мягкий</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="builder-step-head">
+                <span class="builder-step-num">3</span>
+                <h3 class="builder-step-title">Начинка и прослойка</h3>
+              </div>
+              <div class="option-grid">
+                <button type="button" class="option-card selected" aria-pressed="true" data-cake-group="filling" data-label="Спелая малина и конфи" data-extra="8" data-aroma="свежей садовой малины">
+                  <strong>Спелая малина и конфи</strong>
+                  <small>+ 8 BYN · Яркая кислинка</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="filling" data-label="Домашняя солёная карамель и фундук" data-extra="10" data-aroma="тягучей солёной карамели и ореха">
+                  <strong>Солёная карамель и фундук</strong>
+                  <small>+ 10 BYN · Сливочно-ореховый</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="filling" data-label="Пряная вишня с бобами тонка" data-extra="9" data-aroma="спелой вишни и пряной ванили">
+                  <strong>Пряная вишня с бобами тонка</strong>
+                  <small>+ 9 BYN · Глубокий ягодный</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="filling" data-label="Взбитая фермерская сметана и мёд" data-extra="6" data-aroma="нежной деревенской сметаны">
+                  <strong>Фермерская сметана и сливки</strong>
+                  <small>+ 6 BYN · Домашняя классика</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="builder-step">
+              <div class="builder-step-head">
+                <span class="builder-step-num">4</span>
+                <h3 class="builder-step-title">Украшение и дата</h3>
+              </div>
+              <div class="option-grid" style="margin-bottom: 18px;">
+                <button type="button" class="option-card selected" aria-pressed="true" data-cake-group="decor" data-label="Свежие ягоды, инжир и ромашки" data-extra="12">
+                  <strong>Свежие ягоды, инжир и ромашки</strong>
+                  <small>+ 12 BYN · Живой венок</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="decor" data-label="Шоколадный ганаш и фундук" data-extra="10">
+                  <strong>Шоколадный ганаш и фундук</strong>
+                  <small>+ 10 BYN · Подтёки и орехи</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="decor" data-label="Крем и медовая крошка" data-extra="0">
+                  <strong>Крем и медовая крошка</strong>
+                  <small>Включено · Спокойная классика</small>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-cake-group="decor" data-label="Надпись шоколадом" data-extra="7">
+                  <strong>Надпись шоколадом</strong>
+                  <small>+ 7 BYN · Тонкий росчерк</small>
+                </button>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="cake-inscription">Надпись на торте (если нужна)</label>
+                  <input type="text" id="cake-inscription" placeholder="Например: С днём рождения, мама!">
+                </div>
+                <div class="field">
+                  <label for="cake-date">К какой дате приготовить?</label>
+                  <input type="date" id="cake-date">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="order-docket" aria-label="Итог сборки торта">
+            <h3>Ваш торт</h3>
+            <div id="sum-aroma" class="docket-aroma">
+              Во вкусе: тёплого гречишного мёда, свежей садовой малины и нежного сливочного крема.
+            </div>
+            <ul class="docket-list">
+              <li><span>Размер</span><strong id="sum-weight">2 кг (10–12 гостей)</strong></li>
+              <li><span>Основа</span><strong id="sum-sponge">Медовые карамельные коржи</strong></li>
+              <li><span>Начинка</span><strong id="sum-filling">Спелая малина и конфи</strong></li>
+              <li><span>Декор</span><strong id="sum-decor">Свежие ягоды, инжир и ромашки</strong></li>
+              <li><span>Дата выдачи</span><strong id="sum-date">Уточним при звонке</strong></li>
+            </ul>
+            <div class="docket-total">
+              <span>Итого</span>
+              <span id="sum-price" class="docket-total-price">112 BYN</span>
+            </div>
+            <button type="button" id="cake-add-order" class="btn btn-primary btn-block" style="margin-top: 20px;">
+              Добавить торт в корзину
+            </button>
+            <p class="docket-note">
+              Кондитер Елена перезвонит, чтобы уточнить детали украшения и удобное время доставки.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-name">Тёплая Корка</span>
+            <span class="brand-sub">Пекарня и кондитерская · с 2021</span>
+          </a>
+          <p>Хлеб на живой закваске, утренние круассаны на масле 82,5% и домашние торты без мастики каждый день с 7 утра.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="menu.html">Меню и цены</a></li>
+            <li><a href="cakes.html">Торты на заказ</a></li>
+            <li><a href="about.html">О пекарне и контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>На витрине</h4>
+          <ul>
+            <li><a href="menu.html?category=bread">Хлеб на закваске</a></li>
+            <li><a href="menu.html?category=pastry">Сдоба и круассаны</a></li>
+            <li><a href="menu.html?category=cakes">Авторские торты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Заходите в гости</h4>
+          <ul>
+            <li>ул. Хлебная, 14, вход со двора</li>
+            <li>Ежедневно: 07:00 – 21:00</li>
+            <li><a href="tel:+375291234567">+375 (29) 123-45-67</a></li>
+            <li><a href="mailto:hello@teplayakorka.by">hello@teplayakorka.by</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Пекарня «Тёплая Корка»</span>
+        <span>Бесплатная доставка заказов от 65 BYN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
